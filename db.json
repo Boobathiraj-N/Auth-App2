@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "username": "Boobathiraj",
+      "email": "boobathiraj21@gmail.com",
+      "password": "123456",
+      "fullName": "123456",
+      "avatar": "https://i.pravatar.cc/150",
+      "createdAt": "2026-04-17T17:29:32.087Z",
+      "id": "2eHVzaTfxEE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
